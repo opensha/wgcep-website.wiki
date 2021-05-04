@@ -36,15 +36,15 @@ b) UCERF3-TD Prob Gain
 
 Figure 13 (deformation model branch sensitivity):
 
-ORIGINAL: http://opensha.usc.edu/ftp/TimeDependentPreliminary_nofix_redo/m6.7_30yr/BranchSensitivityMaps/DeformationModels_combined.pdf
-FIXED: http://opensha.usc.edu/ftp/UCERF3-TimeDependentSupplements/m6.7_30yr/BranchSensitivityMaps/DeformationModels_combined.pdf
+* ORIGINAL: http://opensha.usc.edu/ftp/TimeDependentPreliminary_nofix_redo/m6.7_30yr/BranchSensitivityMaps/DeformationModels_combined.pdf
+* FIXED: http://opensha.usc.edu/ftp/UCERF3-TimeDependentSupplements/m6.7_30yr/BranchSensitivityMaps/DeformationModels_combined.pdf
 
 Figure 14 (scaling relationship sensitivity)
 
-ORIGINAL: http://opensha.usc.edu/ftp/TimeDependentPreliminary_nofix_redo/m6.7_30yr/BranchSensitivityMaps/ScalingRelationships_combined.pdf
-FIXED: http://opensha.usc.edu/ftp/UCERF3-TimeDependentSupplements/m6.7_30yr/BranchSensitivityMaps/ScalingRelationships_combined.pdf
+* ORIGINAL: http://opensha.usc.edu/ftp/TimeDependentPreliminary_nofix_redo/m6.7_30yr/BranchSensitivityMaps/ScalingRelationships_combined.pdf
+* FIXED: http://opensha.usc.edu/ftp/UCERF3-TimeDependentSupplements/m6.7_30yr/BranchSensitivityMaps/ScalingRelationships_combined.pdf
 
 Figure 15 (probability model sensitivity)
 
-ORIGINAL: http://opensha.usc.edu/ftp/TimeDependentPreliminary_nofix_redo/m6.7_30yr/BranchSensitivityMaps/MagDepAperiodicity_combined.pdf
-FIXED: http://opensha.usc.edu/ftp/UCERF3-TimeDependentSupplements/m6.7_30yr/BranchSensitivityMaps/MagDepAperiodicity_combined.pdf
+* ORIGINAL: http://opensha.usc.edu/ftp/TimeDependentPreliminary_nofix_redo/m6.7_30yr/BranchSensitivityMaps/MagDepAperiodicity_combined.pdf
+* FIXED: http://opensha.usc.edu/ftp/UCERF3-TimeDependentSupplements/m6.7_30yr/BranchSensitivityMaps/MagDepAperiodicity_combined.pdf
