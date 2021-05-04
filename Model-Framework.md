@@ -6,6 +6,7 @@ To this end, we have adopted a modular design (via object-oriented programming; 
 
 Each UCERF is composed of four main model components applied in succession:
 
+
 ![UCERF Main Model Components](resources/MainModelComponents.png)
 
 There will generally be alternative versions of each component, which could represent improvements made over time (e.g., versions 1.0, 2.0, 3.0, ...), or viable alternatives within any version (e.g., 2.0, 2.1, 2.2, ...).
