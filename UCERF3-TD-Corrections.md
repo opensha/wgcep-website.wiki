@@ -29,6 +29,7 @@ Figure 5:
 a) Mean Time Dep Probs:
  * ORIGINAL: http://opensha.usc.edu/ftp/TimeDependentPreliminary_nofix_redo/m6.7_30yr/SubsectionProbabilityMaps/U3_TimeDep_Mean.pdf
  * FIXED: http://opensha.usc.edu/ftp/UCERF3-TimeDependentSupplements/m6.7_30yr/SubsectionProbabilityMaps/U3_TimeDep_Mean.pdf
+
 b) UCERF3-TD Prob Gain
  * ORIGINAL: http://opensha.usc.edu/ftp/TimeDependentPreliminary_nofix_redo/m6.7_30yr/SubsectionProbabilityMaps/U3_Gain.pdf
  * FIXED: http://opensha.usc.edu/ftp/UCERF3-TimeDependentSupplements/m6.7_30yr/SubsectionProbabilityMaps/U3_Gain.pdf
