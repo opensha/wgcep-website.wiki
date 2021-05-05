@@ -2,7 +2,7 @@
 
 ### [*BSSA* Paper (2017)](http://www.bssaonline.org/content/early/2017/02/24/0120160173.abstract) Scenario Simulations
 
-_(raw simulation data is also available in binary files at each link, look for results*.bin. see format information [below](http://www.wgcep.org/UCERF3-ETAS#SimulationDataFormats))_
+*(raw simulation data is also available in binary files at each link, look for results*.bin. see format information [below](#simulation-data-informationformats))*
 
 *   Bombay Beach M4.8: [Full TD](http://opensha.usc.edu/ftp/UCERF3-ETAS/scenarios/2016_02_24-bombay_beach_m4pt8-10yr-full_td-subSeisSupraNucl-gridSeisCorr-scale1.14-noSpont) [No ERT](http://opensha.usc.edu/ftp/UCERF3-ETAS/scenarios/2016_02_24-bombay_beach_m4pt8-10yr-no_ert-subSeisSupraNucl-gridSeisCorr-noSpont)
 *   Central Valley M5: [Full TD](http://opensha.usc.edu/ftp/UCERF3-ETAS/scenarios/2016_02_28-central_valley_m5p0-10yr-full_td-subSeisSupraNucl-gridSeisCorr-scale1.14) [No ERT](http://opensha.usc.edu/ftp/UCERF3-ETAS/scenarios/2016_02_28-central_valley_m5p0-10yr-no_ert-subSeisSupraNucl-gridSeisCorr)
@@ -23,7 +23,7 @@ _(raw simulation data is also available in binary files at each link, look for r
 
 ### [*SRL* Paper (2017)](https://pubs.geoscienceworld.org/ssa/srl/article-abstract/88/5/1259/354096) Simulation Data
 
-*(direct links to binary files, some very large (>40 GB). see format information [below](#simulation-data-information-formats))*
+*(direct links to binary files, some very large (>40 GB). see format information [below](#simulation-data-informationformats))*
 
 *   Parkfield M6, 100k each (200k gridded), M≥2.5 descendant events: [Full TD](http://opensha.usc.edu/ftp/kmilner/ucerf3/etas_published_results/2017_04_13-parkfield-10yr-full_td-subSeisSupraNucl-gridSeisCorr-scale1.14-noSpont/results_descendants.bin) [No ERT](http://opensha.usc.edu/ftp/kmilner/ucerf3/etas_published_results/2017_04_13-parkfield-10yr-no_ert-subSeisSupraNucl-gridSeisCorr-noSpont/results_descendants.bin) [Gridded Only](http://opensha.usc.edu/ftp/kmilner/ucerf3/etas_published_results/2017_04_13-parkfield-10yr-gridded-only/results_descendants.bin)
 *   Bombay Beach M4.8, 100k each, M≥2.5 descendant events: [Full TD](http://opensha.usc.edu/ftp/kmilner/ucerf3/etas_published_results/2016_08_31-bombay_beach_m4pt8-10yr-full_td-subSeisSupraNucl-gridSeisCorr-scale1.14-combined-plus300kNoSpont/results_descendants.bin) [No ERT](http://opensha.usc.edu/ftp/kmilner/ucerf3/etas_published_results/2016_10_27-bombay_beach_m4pt8-10yr-no_ert-subSeisSupraNucl-gridSeisCorr-noSpont-combined/results_descendants.bin)
@@ -33,7 +33,7 @@ _(raw simulation data is also available in binary files at each link, look for r
 
 ### [*Earthquake Spectra* Paper (2017)](http://www.earthquakespectra.org/doi/abs/10.1193/011817EQS017M) Simulation Data
 
-*(direct links to binary files, some very large (>40 GB). see format information [below](#simulation-data-information-formats))*
+*(direct links to binary files, some very large (>40 GB). see format information [below](#simulation-data-informationformats))*
 
 *   Hayward "HayWired" M7.1, 100k each, M≥5 all events (including spontaneous): [Full TD](http://opensha.usc.edu/ftp/kmilner/ucerf3/etas_published_results/2016_06_15-haywired_m7-10yr-full_td-subSeisSupraNucl-gridSeisCorr-scale1.14-combined/results_m5_preserve.bin) [No ERT](http://opensha.usc.edu/ftp/kmilner/ucerf3/etas_published_results/2016_06_15-haywired_m7-10yr-no_ert-subSeisSupraNucl-gridSeisCorr-combined/results_m5_preserve.bin)
 *   Bombay Beach M4.8, 100k each, M≥5 all events (including spontaneous): [Full TD](http://opensha.usc.edu/ftp/kmilner/ucerf3/etas_published_results/2016_08_31-bombay_beach_m4pt8-10yr-full_td-subSeisSupraNucl-gridSeisCorr-scale1.14-combined/results_m5_preserve.bin) [No ERT](http://opensha.usc.edu/ftp/kmilner/ucerf3/etas_published_results/2016_11_22-bombay_beach_m4pt8-10yr-no_ert-subSeisSupraNucl-gridSeisCorr/results_m5_preserve.bin)
@@ -42,7 +42,7 @@ _(raw simulation data is also available in binary files at each link, look for r
 
 ### [*SRL* Paper (2018)](https://pubs.geoscienceworld.org/ssa/srl/article/530336/candidate-products-for-operational-earthquake) Simulation Data
 
-*(direct links to binary files, some very large (>40 GB). see format information [below](#simulation-data-information-formats))*
+*(direct links to binary files, some very large (>40 GB). see format information [below](#simulation-data-informationformats))*
 
 This paper uses UCERF3-ETAS simulations from the 2017 Earthquake Spectra paper, links reproduced below for convenience:
 
