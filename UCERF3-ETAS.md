@@ -2,7 +2,7 @@
 
 ### [*BSSA* Paper (2017)](http://www.bssaonline.org/content/early/2017/02/24/0120160173.abstract) Scenario Simulations
 
-*(raw simulation data is also available in binary files at each link, look for results*.bin. see format information [below](#simulation-data-informationformats))*
+*(raw simulation data is also available in binary files at each link, look for results\*.bin. see format information [below](#simulation-data-informationformats))*
 
 *   Bombay Beach M4.8: [Full TD](http://opensha.usc.edu/ftp/UCERF3-ETAS/scenarios/2016_02_24-bombay_beach_m4pt8-10yr-full_td-subSeisSupraNucl-gridSeisCorr-scale1.14-noSpont) [No ERT](http://opensha.usc.edu/ftp/UCERF3-ETAS/scenarios/2016_02_24-bombay_beach_m4pt8-10yr-no_ert-subSeisSupraNucl-gridSeisCorr-noSpont)
 *   Central Valley M5: [Full TD](http://opensha.usc.edu/ftp/UCERF3-ETAS/scenarios/2016_02_28-central_valley_m5p0-10yr-full_td-subSeisSupraNucl-gridSeisCorr-scale1.14) [No ERT](http://opensha.usc.edu/ftp/UCERF3-ETAS/scenarios/2016_02_28-central_valley_m5p0-10yr-no_ert-subSeisSupraNucl-gridSeisCorr)
