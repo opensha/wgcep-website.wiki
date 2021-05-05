@@ -51,6 +51,6 @@ This paper uses UCERF3-ETAS simulations from the 2017 Earthquake Spectra paper, 
 
 ## Simulation Data Information/Formats
 
-Simulation data is stored in a binary format which is [described here](UCERF3-ETAS-File-Formats).
+Simulation data is stored in a binary format which is [described here](https://github.com/opensha/ucerf3-etas-launcher/blob/master/doc/output_file_formats.md).
 
 Certain fields reference the [UCERF3 Fault System Solution File Format](https://github.com/opensha/opensha-ucerf3/wiki/Fault-System-Solution), which is used as input to the simulations. The specific fault system solution used in all UCERF3-ETAS publications is available here: [UCERF3 Branch Averaged, UCERF3 Spatial Seismicity Branches](http://opensha.usc.edu/ftp/kmilner/ucerf3/2013_05_10-ucerf3p3-production-10runs/2013_05_10-ucerf3p3-production-10runs_COMPOUND_SOL_FM3_1_SpatSeisU3_MEAN_BRANCH_AVG_SOL.zip)
