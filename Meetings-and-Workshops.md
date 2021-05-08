@@ -14,12 +14,12 @@ All past and future meetings and workshops.
 | 05/08/2012  | 05/09/2012  | [UCERF3 Scientific Review Panel](https://www.scec.org/workshops/2012/srp) | Davidson Conference Center, University of Southern California, Los Angeles |
 | 10/25/2011  | 10/25/2011  | Joint NGA-West2 and UCERF3 Meeting  | PEER Headquarters, University of California, Berkeley |
 | 10/24/2011  | 10/24/2011  | [Overview of UCERF3 Model (& Grand Inversion)](https://www.scec.org/workshops/2011/ucerf-gi) | PEER Headquarters, University of California, Berkeley |
-| 06/13/2011  | 06/14/2011  | [Overview of UCERF3 Implementation Plan & SRP Meeting](https://www.scec.org/workshops/2011/ucerf-srp)  | Davidson Conference Center, University of Southern California, Los Angeles |
-| 06/11/2011  | 06/11/2011  | [Workshop on Distribution of Slip in Large Earthquakes](https://www.scec.org/workshops/2011/ucerf-slip)  | Embassy Suites Mandalay Beach, Oxnard, CA |
-| 06/10/2011  | 06/10/2011  | [Workshop on Instrumental & Historical Seismicity in UCERF3](https://www.scec.org/workshops/2011/ucerf-seismicity)  | Embassy Suites Mandalay Beach, Oxnard, CA |
-| 06/09/2011  | 06/09/2011  | [UCERF3 Use of Physics-Based Simulators](https://www.scec.org/workshops/2011/ucerf-simulators) | Embassy Suites Mandalay Beach, Oxnard, CA |
-| 06/08/2011  | 06/08/2011  | [Workshop on Time-Dependent Models in UCERF3](https://www.scec.org/workshops/2011/ucerf-td)  | Embassy Suites Mandalay Beach, Oxnard, CA |
-| 06/04/2011  | 06/04/2011  | [Wrap-Up Workshop on Incorporating Geodetic Surface Deformation Data into UCERF3](https://www.scec.org/workshops/2011/ucerf-geodesy)  | Embassy Suites Mandalay Beach, Oxnard, CA |
+| 06/13/2011  | 06/14/2011  | [Overview of UCERF3 Implementation Plan & SRP Meeting](https://www.scec.org/workshops/2011/ucerf3-srp)  | Davidson Conference Center, University of Southern California, Los Angeles |
+| 06/11/2011  | 06/11/2011  | [Workshop on Distribution of Slip in Large Earthquakes](https://www.scec.org/workshops/2011/ucerf3-slip)  | Embassy Suites Mandalay Beach, Oxnard, CA |
+| 06/10/2011  | 06/10/2011  | [Workshop on Instrumental & Historical Seismicity in UCERF3](https://www.scec.org/workshops/2011/ucerf3-seismicity)  | Embassy Suites Mandalay Beach, Oxnard, CA |
+| 06/09/2011  | 06/09/2011  | [UCERF3 Use of Physics-Based Simulators](https://www.scec.org/workshops/2011/ucerf3-simulators) | Embassy Suites Mandalay Beach, Oxnard, CA |
+| 06/08/2011  | 06/08/2011  | [Workshop on Time-Dependent Models in UCERF3](https://www.scec.org/workshops/2011/ucerf3-td)  | Embassy Suites Mandalay Beach, Oxnard, CA |
+| 06/04/2011  | 06/04/2011  | [Wrap-Up Workshop on Incorporating Geodetic Surface Deformation Data into UCERF3](https://www.scec.org/workshops/2011/ucerf3-geodesy)  | Embassy Suites Mandalay Beach, Oxnard, CA |
 | 04/08/2011  | 04/08/2011  | [UCERF3 Statewide Fault-Model & Paleoseismic Data Workshop (in NoCal)](https://www.scec.org/workshops/2011/ucerf3-paleoseismic)  | Building 3 Auditorium, USGS Campus, Menlo Park, CA |
 | 04/06/2011  | 04/06/2011  | [UCERF3 Statewide Fault-Model & Paleoseismic Data Workshop (in SoCal)](https://www.scec.org/workshops/2011/ucerf3-paleoseismic)  | Mountain Vista Room, Kellogg West Conference Center, Pomona, CA |
 | 03/02/2011  | 03/03/2011  | [UCERF3 Workshop: Distribution of Slip in Large Earthquakes](https://www.scec.org/workshops/2011/ucerf-slip)  | USGS Menlo Park, CA |
