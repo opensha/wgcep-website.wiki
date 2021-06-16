@@ -1,0 +1,9 @@
+theme: jekyll-theme-minimal
+plugins:
+  - jekyll-redirect-from
+  - jekyll-sitemap
+
+title: WGCEP
+description: Working Group on California Earthquake Probabilities
+logo: resources/opensha_logo.png
+show_downloads: false
